@@ -3,7 +3,7 @@ id: 694e74f3-d5f4-4d8a-8c16-ddc72d8d9633
 # id: auto-generert – kopierte verdier overskrives automatisk ved push
 title: Pilot 4 - Tilgjengeliggjøring av vitnemål
 weight: 40
-status: Ny
+status: Til QA
 lastmod: 2026-10-15T16:16:47+02:00
 last_editor: Erik Hagen
 
