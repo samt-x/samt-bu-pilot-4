@@ -5,7 +5,7 @@ linkTitle: "Bakgrunn og overordnet plan"
 weight: 14
 aliases:
  - /pilotering/pilot-4/plan-og-status/
-lastmod: 2026-12-02T02:35:26+01:00
+lastmod: 2026-12-02T02:40:06+01:00
 last_editor: Erik Hagen
 
 ---
